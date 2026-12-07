@@ -8,7 +8,10 @@ def index():
 
 @app.route('/hello')
 def index1():
-    return render_template('index.html')
+    person = "Bob"
+    action = "dancing"
+    return render_template('index.html',
+name=person, verb=action)
 
 @app.route('/goodbye')
 def goodbye():

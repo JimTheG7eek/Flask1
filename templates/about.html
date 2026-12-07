@@ -6,6 +6,10 @@
       <title>Flask Template</title>
    </head>
    <body>
+      <nav>
+         <a href="{{url_for('index') }}">home</a>
+         <a href="{{url_for('index1') }}">Page 1</a>
+      </nav>
       <form>
          <h2>A Few Of My Favorite Things</h2>
          <label>Favorite Color: <input type="text" name="color"/></label><br>

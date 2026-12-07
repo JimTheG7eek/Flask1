@@ -1,11 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Coffee in Swindon</title>
-</head>
-<body>
-<h1><b>Coffee Shop Main Page</b></h1>
-<p><b>Hello to you all</b></p>
-</body>
+<html>
+   <head>
+       <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width">
+      <title>Thank You Note</title>
+   </head>
+   <body>
+     <nav>
+         <a href="{{url_for('index') }}">home</a>
+         <a href="{{url_for('index1') }}">Page 1</a>
+      </nav>
+      <section style="font-size: 18pt;">
+            <p>Dear {{name}},</p>
+            <p>
+               Thank you <em>so much</em> for the {{gift=="wand"}}.
+               I'm having lots of fun {{verb.capitalize()}} with it.
+               It's already made me a better {{noun}}!
+            </p>
+            <p>{{closing_word}},</p>
+            <p>{{author}}</p>
+      </section>
+   </body>
 </html>
